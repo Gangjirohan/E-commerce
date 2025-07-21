@@ -1,0 +1,20 @@
+1. Divide Age Group Data Into Teen, adult And Senior?
+
+Here i separated with different age  group with adulterate like Tee, Adult, senior by using IF OR function
+
+2.Convet A pivot Table into city wise Gender Data?
+
+we can make a simple table. In this table, cities are listed on the left, and for each city, we show how many customers are male, how many are female, and how many are others. It’s like counting and grouping by city and gender.
+
+
+3.convert Data into city Wise purchase data
+
+we group all customers by their City and add up their Monetary (purchase amount) values. This shows how much total money customers from each city have spent. It helps to understand which cities are spending more
+
+4.city wise product purchased data
+
+To analyse city-wise product purchased data, group the dataset by each city and list the products purchased by customers in those cities. Count the number of times each product appears in every city. This helps in understanding the buying preferences of different regions. For example, Mobile phones may be popular in Mumbai and Chennai, while Laptops or EarPods might be more preferred in cities like Hyderabad or Delhi
+
+5.Age group wise purchased Data
+
+Group customers by age group and count their purchases. This shows how much each age group spends and which products are popular among them
